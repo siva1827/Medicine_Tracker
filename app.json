@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Medicine-sync",
+    "name": "Medicine Sync",
     "slug": "Medicine-sync",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,6 +20,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-notifications"
+    ],
+    "scheme": "medicinesync"
   }
 }
